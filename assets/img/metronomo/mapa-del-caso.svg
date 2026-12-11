@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 718" width="1220" height="718">
+<rect width="1220" height="718" fill="#f7efe2"/>
+<text x="610.0" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#3b2a20">Metrónomo flamenco: de los tangos a 35 palos en una tarde</text>
+<rect x="190" y="92" width="320" height="36" rx="18" fill="#b5402a"/>
+<text x="350.0" y="117" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#fff">① PROBLEMA</text>
+<rect x="530" y="92" width="320" height="36" rx="18" fill="#b7791f"/>
+<text x="690.0" y="117" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#fff">② PROCESO</text>
+<rect x="870" y="92" width="320" height="36" rx="18" fill="#2f7d4f"/>
+<text x="1030.0" y="117" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#fff">③ SOLUCIÓN</text>
+<text x="170" y="204.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">Punto de partida</text>
+<rect x="190" y="150" width="320" height="96" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="150" width="6" height="96" rx="3" fill="#b5402a"/>
+<text x="210" y="178" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Un compás fiable para estudiar y</text>
+<text x="210" y="200" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">acompañar, que cualquiera pueda</text>
+<text x="210" y="222" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">abrir.</text>
+<path d="M512 191.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="150" width="320" height="96" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="150" width="6" height="96" rx="3" fill="#b7791f"/>
+<text x="550" y="178" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Primera versión con tangos y, a</text>
+<text x="550" y="200" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">los nueve minutos, seis palos más.</text>
+<path d="M852 191.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="150" width="320" height="96" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="150" width="6" height="96" rx="3" fill="#2f7d4f"/>
+<text x="890" y="178" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Una web que se abre en el</text>
+<text x="890" y="200" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">navegador, sin instalar nada.</text>
+<text x="170" y="316.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">Jaleos</text>
+<rect x="190" y="262" width="320" height="96" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="262" width="6" height="96" rx="3" fill="#b5402a"/>
+<text x="210" y="290" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">La voz sintética del sistema</text>
+<text x="210" y="312" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">sonaba robótica.</text>
+<path d="M512 303.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="262" width="320" height="96" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="262" width="6" height="96" rx="3" fill="#b7791f"/>
+<text x="550" y="290" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">No había jaleos sueltos con</text>
+<text x="550" y="312" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">licencia libre: grabador en la</text>
+<text x="550" y="334" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">propia web.</text>
+<path d="M852 303.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="262" width="320" height="96" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="262" width="6" height="96" rx="3" fill="#2f7d4f"/>
+<text x="890" y="290" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Jaleos con la voz de Lito,</text>
+<text x="890" y="312" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">guardados en la web para todos.</text>
+<text x="170" y="428.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">Sonar a tiempo</text>
+<rect x="190" y="374" width="320" height="96" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="374" width="6" height="96" rx="3" fill="#b5402a"/>
+<text x="210" y="402" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Con el ordenador ocupado, golpes</text>
+<text x="210" y="424" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">tarde y luz por delante.</text>
+<path d="M512 415.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="374" width="320" height="96" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="374" width="6" height="96" rx="3" fill="#b7791f"/>
+<text x="550" y="402" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Reloj de audio, golpes programados</text>
+<text x="550" y="424" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">por adelantado y pruebas</text>
+<text x="550" y="446" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">automáticas.</text>
+<path d="M852 415.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="374" width="320" height="96" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="374" width="6" height="96" rx="3" fill="#2f7d4f"/>
+<text x="890" y="402" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Sonido y luz a la par, también en</text>
+<text x="890" y="424" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">sesiones largas.</text>
+<text x="170" y="529.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">Crecer</text>
+<rect x="190" y="486" width="320" height="74" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="486" width="6" height="74" rx="3" fill="#b5402a"/>
+<text x="210" y="514" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Cada palo tiene su cuenta, sus</text>
+<text x="210" y="536" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">acentos y sus marcajes.</text>
+<path d="M512 516.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="486" width="320" height="74" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="486" width="6" height="74" rx="3" fill="#b7791f"/>
+<text x="550" y="514" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Lito valida palos y acentos;</text>
+<text x="550" y="536" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Claude los escribe y los prueba.</text>
+<path d="M852 516.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="486" width="320" height="74" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="486" width="6" height="74" rx="3" fill="#2f7d4f"/>
+<text x="890" y="514" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">35 palos, 296 marcajes, editor</text>
+<text x="890" y="536" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">propio y comunidad.</text>
+<text x="170" y="630.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">Estudiar mejor</text>
+<rect x="190" y="576" width="320" height="96" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="576" width="6" height="96" rx="3" fill="#b5402a"/>
+<text x="210" y="604" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Arrancar de golpe, pantalla que se</text>
+<text x="210" y="626" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">apaga, luz adelantada con</text>
+<text x="210" y="648" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Bluetooth.</text>
+<path d="M512 617.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="576" width="320" height="96" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="576" width="6" height="96" rx="3" fill="#b7791f"/>
+<text x="550" y="604" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Lista de lo que falta, por</text>
+<text x="550" y="626" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">prioridad, y el primer bloque</text>
+<text x="550" y="648" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">hecho.</text>
+<path d="M852 617.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="576" width="320" height="96" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="576" width="6" height="96" rx="3" fill="#2f7d4f"/>
+<text x="890" y="604" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Cuenta de entrada, compases en</text>
+<text x="890" y="626" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">silencio y N compases y remate.</text>
+</svg>

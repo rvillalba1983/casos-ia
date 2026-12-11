@@ -1,0 +1,12 @@
+{"titulo": "Cómo avanzó cada cambio",
+ "fondo": "#f7efe2", "tinta": "#3b2a20",
+ "ruta": "assets/img/metronomo/ciclo.svg",
+ "centro": ["Una vuelta", "por cambio"],
+ "leyenda": [["Lito", "#b5402a"], ["Claude", "#b7791f"], ["La web", "#2f7d4f"]],
+ "pasos": [
+  ["Pedir", "Lo que falla o falta, en palabras", "#b5402a", "LITO"],
+  ["Programar", "El código del cambio", "#b7791f", "CLAUDE"],
+  ["Probar", "En el navegador y con pruebas", "#b7791f", "CLAUDE"],
+  ["Publicar", "Un cambio revisable en GitHub", "#2f7d4f", "LA WEB"],
+  ["Escuchar", "Abrirla, tocar encima y validar", "#b5402a", "LITO"]
+ ]}

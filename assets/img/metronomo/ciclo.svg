@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 830" width="1200" height="830">
+<rect width="1200" height="830" fill="#f7efe2"/>
+<text x="600.0" y="56" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-style="italic" fill="#3b2a20">Cómo avanzó cada cambio</text>
+<circle cx="600" cy="410" r="270" fill="none" stroke="#3b2a20" stroke-opacity="0.18" stroke-width="3" stroke-dasharray="10 8"/>
+<path d="M-9 -8 L9 0 L-9 8 z" transform="translate(758.7 191.6) rotate(36.0)" fill="#3b2a20" opacity="0.5"/>
+<path d="M-9 -8 L9 0 L-9 8 z" transform="translate(856.8 493.4) rotate(108.0)" fill="#3b2a20" opacity="0.5"/>
+<path d="M-9 -8 L9 0 L-9 8 z" transform="translate(600.0 680.0) rotate(180.0)" fill="#3b2a20" opacity="0.5"/>
+<path d="M-9 -8 L9 0 L-9 8 z" transform="translate(343.2 493.4) rotate(252.0)" fill="#3b2a20" opacity="0.5"/>
+<path d="M-9 -8 L9 0 L-9 8 z" transform="translate(441.3 191.6) rotate(324.0)" fill="#3b2a20" opacity="0.5"/>
+<rect x="485.0" y="88.0" width="230" height="104" rx="14" fill="#fff" stroke="#b5402a" stroke-width="2.5"/>
+<circle cx="509.0" cy="112.0" r="15" fill="#b5402a"/>
+<text x="509.0" y="118.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">1</text>
+<text x="533.0" y="118.0" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#2a2622">Pedir</text>
+<text x="501.0" y="148.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4a4540">Lo que falla o falta, en</text>
+<text x="501.0" y="167.0" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4a4540">palabras</text>
+<text x="703.0" y="182.0" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#b5402a">LITO</text>
+<rect x="741.8" y="274.6" width="230" height="104" rx="14" fill="#fff" stroke="#b7791f" stroke-width="2.5"/>
+<circle cx="765.8" cy="298.6" r="15" fill="#b7791f"/>
+<text x="765.8" y="304.6" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">2</text>
+<text x="789.8" y="304.6" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#2a2622">Programar</text>
+<text x="757.8" y="334.6" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4a4540">El código del cambio</text>
+<text x="959.8" y="368.6" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#b7791f">CLAUDE</text>
+<rect x="643.7" y="576.4" width="230" height="104" rx="14" fill="#fff" stroke="#b7791f" stroke-width="2.5"/>
+<circle cx="667.7" cy="600.4" r="15" fill="#b7791f"/>
+<text x="667.7" y="606.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">3</text>
+<text x="691.7" y="606.4" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#2a2622">Probar</text>
+<text x="659.7" y="636.4" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4a4540">En el navegador y con</text>
+<text x="659.7" y="655.4" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4a4540">pruebas</text>
+<text x="861.7" y="670.4" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#b7791f">CLAUDE</text>
+<rect x="326.3" y="576.4" width="230" height="104" rx="14" fill="#fff" stroke="#2f7d4f" stroke-width="2.5"/>
+<circle cx="350.3" cy="600.4" r="15" fill="#2f7d4f"/>
+<text x="350.3" y="606.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">4</text>
+<text x="374.3" y="606.4" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#2a2622">Publicar</text>
+<text x="342.3" y="636.4" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4a4540">Un cambio revisable en</text>
+<text x="342.3" y="655.4" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4a4540">GitHub</text>
+<text x="544.3" y="670.4" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#2f7d4f">LA WEB</text>
+<rect x="228.2" y="274.6" width="230" height="104" rx="14" fill="#fff" stroke="#b5402a" stroke-width="2.5"/>
+<circle cx="252.2" cy="298.6" r="15" fill="#b5402a"/>
+<text x="252.2" y="304.6" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff">5</text>
+<text x="276.2" y="304.6" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#2a2622">Escuchar</text>
+<text x="244.2" y="334.6" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4a4540">Abrirla, tocar encima y</text>
+<text x="244.2" y="353.6" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#4a4540">validar</text>
+<text x="446.2" y="368.6" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#b5402a">LITO</text>
+<text x="600" y="400" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-style="italic" fill="#3b2a20">Una vuelta</text>
+<text x="600" y="430" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-style="italic" fill="#3b2a20">por cambio</text>
+<rect x="60" y="788" width="16" height="16" rx="4" fill="#b5402a"/>
+<text x="84" y="801" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#4a4540">Lito</text>
+<rect x="280" y="788" width="16" height="16" rx="4" fill="#b7791f"/>
+<text x="304" y="801" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#4a4540">Claude</text>
+<rect x="500" y="788" width="16" height="16" rx="4" fill="#2f7d4f"/>
+<text x="524" y="801" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#4a4540">La web</text>
+</svg>

@@ -1,0 +1,10 @@
+{"titulo": "Metrónomo flamenco: de los tangos a 35 palos en una tarde",
+ "fondo": "#f7efe2", "tinta": "#3b2a20",
+ "ruta": "assets/img/metronomo/mapa-del-caso.svg",
+ "filas": [
+  ["Punto de partida", ["Un compás fiable para estudiar y acompañar, que cualquiera pueda abrir.", "Primera versión con tangos y, a los nueve minutos, seis palos más.", "Una web que se abre en el navegador, sin instalar nada."]],
+  ["Jaleos", ["La voz sintética del sistema sonaba robótica.", "No había jaleos sueltos con licencia libre: grabador en la propia web.", "Jaleos con la voz de Lito, guardados en la web para todos."]],
+  ["Sonar a tiempo", ["Con el ordenador ocupado, golpes tarde y luz por delante.", "Reloj de audio, golpes programados por adelantado y pruebas automáticas.", "Sonido y luz a la par, también en sesiones largas."]],
+  ["Crecer", ["Cada palo tiene su cuenta, sus acentos y sus marcajes.", "Lito valida palos y acentos; Claude los escribe y los prueba.", "35 palos, 296 marcajes, editor propio y comunidad."]],
+  ["Estudiar mejor", ["Arrancar de golpe, pantalla que se apaga, luz adelantada con Bluetooth.", "Lista de lo que falta, por prioridad, y el primer bloque hecho.", "Cuenta de entrada, compases en silencio y N compases y remate."]]
+ ]}
