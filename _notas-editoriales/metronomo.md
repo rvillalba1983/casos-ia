@@ -1,7 +1,7 @@
 # Notas editoriales · Metrónomo flamenco
 
 Post: `_posts/2026-12-11-metronomo-flamenco-en-una-tarde-con-ia.md`
-Fuentes: repositorio `rvillalba1983/metronomo-flamenco` (55 commits del 11 dic 2026, 14:15–21:59, PR #1–#38), cifras contadas ejecutando `js/marcajes.js` y `js/plantillas.js`, y el doc «Qué le falta al metrónomo flamenco» (solo la parte pendiente, a petición del autor).
+Fuentes: repositorio `rvillalba1983/metronomo-flamenco` (55 commits del 11 dic 2026, PR #1–#38; el autor fija el inicio a las 16:00), cifras contadas ejecutando `js/marcajes.js` y `js/plantillas.js`, y el doc «Qué le falta al metrónomo flamenco» (solo la parte pendiente, a petición del autor).
 
 ## Decisiones del autor (11 dic)
 - Motivo: compartirlo con otros.
@@ -34,4 +34,4 @@ Crónica de una tarde construyendo con IA un metrónomo flamenco web: de los tan
 
 ## Por actualizar
 - [ ] Cuando se hagan los bloques pendientes (móvil, baile, voz y guitarra, método), pasar de «Futuro» a «Hecho».
-- [ ] En el móvil (390 px) el botón «Entrar» tapa el final del antetítulo «Compás para estudiar y acompañar» en la web del metrónomo.
+- [x] Arreglado (PR #42): en el móvil el botón «Entrar» tapaba el antetítulo de la web del metrónomo.

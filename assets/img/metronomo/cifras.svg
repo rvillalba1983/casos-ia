@@ -26,9 +26,9 @@
 <text x="824.0" y="282" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#6b5a4c">38 de ellos revisados</text>
 <text x="824.0" y="304" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#6b5a4c">como pull requests</text>
 <rect x="942.0" y="90" width="212" height="260" rx="14" fill="#fff" stroke="#6b5a4c" stroke-width="2"/>
-<text x="1048.0" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#6b5a4c">7 h 44 min</text>
-<text x="1048.0" y="228" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#3b2a20">de reloj</text>
+<text x="1048.0" y="185" text-anchor="middle" font-family="Georgia, serif" font-size="36" fill="#6b5a4c">6 horas</text>
+<text x="1048.0" y="228" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#3b2a20">de tarde</text>
 <line x1="982.0" y1="250" x2="1114.0" y2="250" stroke="#6b5a4c" stroke-width="1.5" opacity="0.5"/>
-<text x="1048.0" y="282" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#6b5a4c">del primer cambio</text>
-<text x="1048.0" y="304" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#6b5a4c">al último</text>
+<text x="1048.0" y="282" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#6b5a4c">de las 16:00</text>
+<text x="1048.0" y="304" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#6b5a4c">a las 22:00</text>
 </svg>

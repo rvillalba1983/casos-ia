@@ -4,7 +4,7 @@ title: "Metrónomo flamenco: de los tangos a 35 palos en una tarde con IA"
 date: 2026-12-11 21:00:00 +0100
 categories: [casos-de-uso]
 tags: [flamenco, musica, metronomo, web, claude, desarrollo]
-description: "Crónica de una tarde: un metrónomo web para estudiar y acompañar el compás, que empezó con tangos a las 14:15 y a las 22:00 tenía 35 palos, jaleos con voz propia y 296 marcajes. Qué programó la IA y qué siguió dependiendo del oído de una persona."
+description: "Crónica de una tarde: un metrónomo web para estudiar y acompañar el compás, que empezó con tangos a las 16:00 y a las 22:00 tenía 35 palos, jaleos con voz propia y 296 marcajes. Qué programó la IA y qué siguió dependiendo del oído de una persona."
 image: /assets/img/metronomo/cabecera.png
 lang: es
 ---
@@ -15,7 +15,7 @@ lang: es
   <a href="{{ '/assets/img/metronomo/cabecera.svg' | relative_url }}" title="Ver a tamaño completo"><img src="{{ '/assets/img/metronomo/cabecera.svg' | relative_url }}" alt="Ilustración nocturna del Albaicín con una rueda de compás de 12 tiempos, acentos en 3, 6, 8, 10 y 12, y un metrónomo en el centro, junto al título Metrónomo flamenco"></a>
 </figure>
 
-<p class="entradilla">El flamenco se estudia con el compás de fondo, y cada palo tiene el suyo: cuatro tiempos en los tangos, doce en la soleá o las bulerías, con los acentos en sitios distintos. El <strong>Metrónomo flamenco</strong> nació para que cualquiera pueda abrir ese compás en el navegador, sin instalar nada. Esta es la crónica de una sola tarde: a las 14:15 tocaba tangos con sonidos sintéticos y a las 21:59 tenía <strong>35 palos, 296 marcajes y jaleos con voz propia</strong>. La IA escribió el código. Lo que no podía hacer ella es lo que decide si un metrónomo flamenco sirve: <strong>escucharlo</strong>.</p>
+<p class="entradilla">El flamenco se estudia con el compás de fondo, y cada palo tiene el suyo: cuatro tiempos en los tangos, doce en la soleá o las bulerías, con los acentos en sitios distintos. El <strong>Metrónomo flamenco</strong> nació para que cualquiera pueda abrir ese compás en el navegador, sin instalar nada. Esta es la crónica de una sola tarde: a las 16:00 empezó con tangos y sonidos sintéticos, y a las 22:00 tenía <strong>35 palos, 296 marcajes y jaleos con voz propia</strong>. La IA escribió el código. Lo que no podía hacer ella es lo que decide si un metrónomo flamenco sirve: <strong>escucharlo</strong>.</p>
 
 <div class="resultado" markdown="0">
   <span class="resultado-titulo">③ El resultado: la web</span>
@@ -37,7 +37,7 @@ lang: es
   <div><strong>Para qué</strong>Estudiar y acompañar el compás, y compartirlo</div>
   <div><strong>Asistente</strong>Claude</div>
   <div><strong>Tecnología</strong>HTML · JavaScript · Web Audio · Supabase · GitHub Pages</div>
-  <div><strong>Desarrollo</strong>11 dic 2026, de 14:15 a 21:59</div>
+  <div><strong>Desarrollo</strong>11 dic 2026, de 16:00 a 22:00</div>
 </div>
 
 <figure class="post-figura">
@@ -46,11 +46,11 @@ lang: es
 </figure>
 
 <figure class="post-figura">
-  <a href="{{ '/assets/img/metronomo/cronologia.svg' | relative_url }}" title="Ver a tamaño completo"><img src="{{ '/assets/img/metronomo/cronologia.svg' | relative_url }}" alt="Línea de tiempo de 14:00 a 22:00 con 55 puntos, uno por cambio publicado, agrupados en cinco tramos: primeros pasos, voces y palos, sonar bien, pulir y crecer, y estudiar mejor"></a>
-  <figcaption>La tarde, cambio a cambio. Cada capítulo de este artículo es uno de estos cinco tramos.</figcaption>
+  <a href="{{ '/assets/img/metronomo/cronologia.svg' | relative_url }}" title="Ver a tamaño completo"><img src="{{ '/assets/img/metronomo/cronologia.svg' | relative_url }}" alt="Línea de tiempo de 16:00 a 22:00 con un punto por cambio publicado, agrupados en cuatro tramos: primeros pasos, sonar bien, pulir y crecer, y estudiar mejor"></a>
+  <figcaption>La tarde, cambio a cambio, en cuatro tramos.</figcaption>
 </figure>
 
-<span class="capitulo-num">Capítulo 1 · 14:15</span>
+<span class="capitulo-num">Capítulo 1 · 16:00</span>
 
 ## Primeros pasos: un compás que se pueda abrir en cualquier sitio
 
@@ -59,16 +59,16 @@ Para estudiar flamenco hace falta llevar el compás, y para llevarlo hay que oí
 </div>
 
 <div class="bloque bloque-proceso" markdown="1">
-<span class="etiqueta hecho">Hecho</span> La primera versión llegó a las 14:15 con **tangos**: un motor de sonido sobre el reloj de audio del navegador, marcajes para estudio, cante y baile, sonidos sintetizados, botón *tap* para marcar la velocidad y un modo de **secuencia por minutos** para encadenar tramos.
+<span class="etiqueta hecho">Hecho</span> Empezamos a las 16:00 con **tangos**: un motor de sonido sobre el reloj de audio del navegador, marcajes para estudio, cante y baile, sonidos sintetizados, botón *tap* para marcar la velocidad y un modo de **secuencia por minutos** para encadenar tramos.
 
-Nueve minutos después ya había **seis palos más**: tientos, soleá, alegrías, bulerías, seguiriya y fandangos, con tres marcajes cada uno. Cada palo se muestra con su propia cuenta; las bulerías, por ejemplo, se cuentan desde el 12.
+Enseguida llegaron **seis palos más**: tientos, soleá, alegrías, bulerías, seguiriya y fandangos, con tres marcajes cada uno. Cada palo se muestra con su propia cuenta; las bulerías, por ejemplo, se cuentan desde el 12.
 </div>
 
 <div class="bloque bloque-solucion" markdown="1">
 Una web en GitHub Pages con los siete palos principales. Sonaba, pero sonaba a ordenador.
 </div>
 
-<span class="capitulo-num">Capítulo 2 · 15:26</span>
+<span class="capitulo-num">Capítulo 2 · 16:10</span>
 
 ## Voces y palos: fuera la voz robótica
 
@@ -209,12 +209,12 @@ Un metrónomo que acompaña la sesión de principio a fin, no solo el compás.
 </div>
 
 <figure class="post-figura">
-  <a href="{{ '/assets/img/metronomo/cifras.svg' | relative_url }}" title="Ver a tamaño completo"><img src="{{ '/assets/img/metronomo/cifras.svg' | relative_url }}" alt="Cinco cifras: 35 palos, 296 marcajes, 352 plantillas de secuencia, 55 cambios de los que 38 son pull requests, y 7 horas y 44 minutos del primer cambio al último"></a>
+  <a href="{{ '/assets/img/metronomo/cifras.svg' | relative_url }}" title="Ver a tamaño completo"><img src="{{ '/assets/img/metronomo/cifras.svg' | relative_url }}" alt="Cinco cifras: 35 palos, 296 marcajes, 352 plantillas de secuencia, 55 cambios de los que 38 son pull requests, y 6 horas de tarde, de las 16:00 a las 22:00"></a>
   <figcaption>Recuento hecho con el propio código del metrónomo al final del día.</figcaption>
 </figure>
 
 <div class="bloque bloque-rigor" markdown="1">
-**Sobre las cifras.** Los palos, marcajes y plantillas se han contado con el código de la web, no a mano. Las horas son las de los cambios en el repositorio: 7 h 44 min van del primero al último, **no son horas de trabajo medidas**. Las pruebas automáticas comprueban que cada golpe cae en su sitio, pero **no si un marcaje es fiel al palo**: eso lo decide el oído de quien lo conoce.
+**Sobre las cifras.** Los palos, marcajes y plantillas se han contado con el código de la web, no a mano. Las seis horas van de las 16:00 a las 22:00 y **no descuentan pausas**: no son horas de trabajo medidas. Las pruebas automáticas comprueban que cada golpe cae en su sitio, pero **no si un marcaje es fiel al palo**: eso lo decide el oído de quien lo conoce.
 </div>
 
 ## Lo que queda pendiente
@@ -240,7 +240,7 @@ Queda además una decisión de Lito: qué versión del fandango de Huelva se que
 ## Cuatro ideas para tu propio proyecto
 
 <div class="bloque bloque-aprendizaje" markdown="1">
-1. **Empieza por lo mínimo que suena.** Un palo bien hecho a las 14:15 dio la base para los otros 34.
+1. **Empieza por lo mínimo que suena.** Un palo bien hecho al empezar dio la base para los otros 34.
 2. **Si no existe el material, que lo cree la herramienta.** El grabador de jaleos sustituyó a una búsqueda sin resultados.
 3. **Pide a la IA que pruebe lo que no se puede comprobar a ojo.** Un desfase de unos milisegundos no se ve; una prueba automática sí lo detecta.
 4. **El juicio final es de quien conoce el oficio.** La IA programa el compás, pero que suene flamenco lo decide quien lo escucha.
