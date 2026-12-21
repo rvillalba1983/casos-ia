@@ -1,0 +1,11 @@
+{"titulo": "Un kit musical de 8 apps: qué necesita un músico y qué app lo resuelve",
+ "fondo": "#f7efe2", "tinta": "#3b2a20",
+ "ruta": "assets/img/kit-musical/mapa-del-caso.svg",
+ "filas": [
+  ["El compás", ["Cada música tiene su compás, sus acentos y sus instrumentos.", "Un motor común y cuatro metrónomos con marcajes propios.", "112 palos y estilos y más de mil marcajes."]],
+  ["Afinar", ["Afinar algo más que una guitarra, y también la voz.", "Detección de tono en el navegador y afinaciones por instrumento.", "Afina: 50 instrumentos, bordón, tu voz y ejercicios."]],
+  ["Practicar", ["La canción va demasiado rápida o en otro tono.", "Frenar sin cambiar el tono y repetir un trozo.", "Practica: frenar, cambiar el tono, sacar el tempo y grabar encima."]],
+  ["Tocar en directo", ["Letras, tonos y listas en papeles sueltos.", "Repertorio en el aparato y modo escenario con pedal.", "Directo: conciertos, repertorio, escenario y armonía."]],
+  ["La teoría", ["La teoría se estudia en diagramas que no suenan.", "Lecciones sobre el mástil con retos que escuchan.", "Aprende: 8 lecciones en cuatro pasos."]],
+  ["Una sola base", ["Ocho apps que repetirían código y no se hablarían.", "Código común en tres niveles y enlaces entre apps.", "Un arreglo llega a todas, 62 idiomas y rutinas."]]
+ ]}

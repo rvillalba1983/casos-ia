@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f7efe2"/>
+<text x="600" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-style="italic" fill="#3b2a20">Ocho apps, una sola base de código</text>
+<text x="600" y="80" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6b5a4c">Cada app tiene su repositorio, su dirección y su diseño; lo que comparten vive en «música común»</text>
+<text x="40" y="128" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#6b5a4c">3 · LO PROPIO DE CADA APP</text>
+<rect x="42.5" y="142" width="128" height="78" rx="10" fill="#fff" stroke="#b5402a" stroke-width="2"/>
+<text x="106.5" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#b5402a">Flamenco</text>
+<rect x="183.5" y="142" width="128" height="78" rx="10" fill="#fff" stroke="#b5402a" stroke-width="2"/>
+<text x="247.5" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#b5402a">Latino</text>
+<rect x="324.5" y="142" width="128" height="78" rx="10" fill="#fff" stroke="#b5402a" stroke-width="2"/>
+<text x="388.5" y="174" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#b5402a">Canción de</text>
+<text x="388.5" y="194" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#b5402a">autor</text>
+<rect x="465.5" y="142" width="128" height="78" rx="10" fill="#fff" stroke="#b5402a" stroke-width="2"/>
+<text x="529.5" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#b5402a">Estilos</text>
+<rect x="606.5" y="142" width="128" height="78" rx="10" fill="#fff" stroke="#2f7d4f" stroke-width="2"/>
+<text x="670.5" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#2f7d4f">Afina</text>
+<rect x="747.5" y="142" width="128" height="78" rx="10" fill="#fff" stroke="#2f7d4f" stroke-width="2"/>
+<text x="811.5" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#2f7d4f">Practica</text>
+<rect x="888.5" y="142" width="128" height="78" rx="10" fill="#fff" stroke="#2f7d4f" stroke-width="2"/>
+<text x="952.5" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#2f7d4f">Directo</text>
+<rect x="1029.5" y="142" width="128" height="78" rx="10" fill="#fff" stroke="#2f7d4f" stroke-width="2"/>
+<text x="1093.5" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#2f7d4f">Aprende</text>
+<text x="40" y="294" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#6b5a4c">2 · POR TIPO DE APP</text>
+<rect x="42.5" y="308" width="551.0" height="118" rx="12" fill="#faeae4" stroke="#b5402a" stroke-width="2"/>
+<text x="318.0" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#b5402a">Metrónomo</text>
+<text x="318.0" y="364" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">motor de audio, voz que cuenta, editor de marcajes,</text>
+<text x="318.0" y="385" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">secuencias, modo escenario y grabador</text>
+<rect x="606.5" y="308" width="551.0" height="118" rx="12" fill="#e8f2eb" stroke="#2f7d4f" stroke-width="2"/>
+<text x="882.0" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#2f7d4f">Utilidades</text>
+<text x="882.0" y="364" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">tono, sonidos de guitarra, acordes, ejercicios</text>
+<text x="882.0" y="385" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">con puntos y Mis grabaciones</text>
+<line x1="106.5" y1="222" x2="106.5" y2="306" stroke="#b5402a" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="247.5" y1="222" x2="247.5" y2="306" stroke="#b5402a" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="388.5" y1="222" x2="388.5" y2="306" stroke="#b5402a" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="529.5" y1="222" x2="529.5" y2="306" stroke="#b5402a" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="670.5" y1="222" x2="670.5" y2="306" stroke="#2f7d4f" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="811.5" y1="222" x2="811.5" y2="306" stroke="#2f7d4f" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="952.5" y1="222" x2="952.5" y2="306" stroke="#2f7d4f" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+<line x1="1093.5" y1="222" x2="1093.5" y2="306" stroke="#2f7d4f" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.7"/>
+<rect x="380" y="230" width="440" height="24" fill="#f7efe2"/>
+<text x="600" y="246" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6b5a4c">marcajes, sonidos, plantillas, lecciones, diseño y traducciones</text>
+<text x="40" y="474" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#6b5a4c">1 · TODAS LAS APPS</text>
+<rect x="42.5" y="488" width="1115.0" height="118" rx="12" fill="#e7eef6" stroke="#2b5f8f" stroke-width="2"/>
+<text x="600.0" y="518" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#2b5f8f">Base común</text>
+<text x="600.0" y="544" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">62 idiomas · app instalable y sin conexión · entrar con Google · grabar lo que suena</text>
+<text x="600.0" y="565" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">enlaces entre apps · rutinas de práctica · sello «Creada por Lito» · créditos y privacidad</text>
+<line x1="318.0" y1="428" x2="318.0" y2="486" stroke="#2b5f8f" stroke-width="1.6" stroke-dasharray="4 4"/>
+<line x1="882.0" y1="428" x2="882.0" y2="486" stroke="#2b5f8f" stroke-width="1.6" stroke-dasharray="4 4"/>
+</svg>

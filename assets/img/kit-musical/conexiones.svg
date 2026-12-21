@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640">
+<rect width="1200" height="640" fill="#f7efe2"/>
+<text x="600" y="50" text-anchor="middle" font-family="Georgia, serif" font-size="30" font-style="italic" fill="#3b2a20">Cómo se pasan el trabajo unas apps a otras</text>
+<text x="600" y="80" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6b5a4c">Todas viven en la misma dirección web, así que comparten grabaciones y se abren unas a otras con un enlace</text>
+<rect x="470" y="120" width="260" height="96" rx="12" fill="#fff" stroke="#2f7d4f" stroke-width="2"/>
+<text x="600.0" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#2f7d4f">Practica</text>
+<text x="600.0" y="176" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">saca el tempo y el tono</text>
+<text x="600.0" y="197" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">de tu canción</text>
+<rect x="60" y="300" width="300" height="120" rx="12" fill="#fff" stroke="#b5402a" stroke-width="2"/>
+<text x="210.0" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#b5402a">Los 4 metrónomos</text>
+<text x="210.0" y="356" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">flamenco, latino,</text>
+<text x="210.0" y="377" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">canción de autor y estilos</text>
+<rect x="840" y="300" width="300" height="120" rx="12" fill="#fff" stroke="#2f7d4f" stroke-width="2"/>
+<text x="990.0" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#2f7d4f">Afina</text>
+<text x="990.0" y="356" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">bordón en el tono</text>
+<text x="990.0" y="377" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">de la canción</text>
+<rect x="450" y="300" width="300" height="120" rx="12" fill="#fbf3e2" stroke="#b7791f" stroke-width="2"/>
+<text x="600.0" y="330" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#b7791f">Mis grabaciones</text>
+<text x="600.0" y="356" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">lo que grabas en una app</text>
+<text x="600.0" y="377" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">se abre en las demás</text>
+<rect x="300" y="496" width="600" height="104" rx="12" fill="#e7eef6" stroke="#2b5f8f" stroke-width="2"/>
+<text x="600.0" y="526" text-anchor="middle" font-family="Georgia, serif" font-size="19" font-style="italic" fill="#2b5f8f">Rutinas</text>
+<text x="600.0" y="552" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">pasos de práctica de una app a otra, con minutos y «Siguiente paso»,</text>
+<text x="600.0" y="573" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#3b2a20">que se comparten con un enlace</text>
+<path d="M520 216 L300 296" fill="none" stroke="#b5402a" stroke-width="2.4"/>
+<path d="M300 296 L307.5 286.7 L311.8 298.3 Z" fill="#b5402a"/>
+<text x="375" y="245" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#b5402a" font-weight="600">el tempo</text>
+<path d="M680 216 L900 296" fill="none" stroke="#2f7d4f" stroke-width="2.4"/>
+<path d="M900 296 L888.2 298.3 L892.5 286.7 Z" fill="#2f7d4f"/>
+<text x="825" y="245" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#2f7d4f" font-weight="600">el tono</text>
+<path d="M362 360 L446 360" fill="none" stroke="#b7791f" stroke-width="2.4"/>
+<path d="M446 360 L435.7 366.2 L435.7 353.8 Z" fill="#b7791f"/>
+<path d="M838 360 L754 360" fill="none" stroke="#b7791f" stroke-width="2.4"/>
+<path d="M754 360 L764.3 353.8 L764.3 366.2 Z" fill="#b7791f"/>
+<path d="M600 298 L600 220" fill="none" stroke="#b7791f" stroke-width="2.4"/>
+<path d="M600 220 L606.2 230.3 L593.8 230.3 Z" fill="#b7791f"/>
+<text x="612" y="262" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="14.5" fill="#b7791f" font-weight="600">grabar encima</text>
+</svg>

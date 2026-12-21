@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1220 720" width="1220" height="720">
+<rect width="1220" height="720" fill="#f7efe2"/>
+<text x="610.0" y="58" text-anchor="middle" font-family="Georgia, serif" font-size="32" font-style="italic" fill="#3b2a20">Un kit musical de 8 apps: qué necesita un músico y qué app lo resuelve</text>
+<rect x="190" y="92" width="320" height="36" rx="18" fill="#b5402a"/>
+<text x="350.0" y="117" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#fff">① PROBLEMA</text>
+<rect x="530" y="92" width="320" height="36" rx="18" fill="#b7791f"/>
+<text x="690.0" y="117" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#fff">② PROCESO</text>
+<rect x="870" y="92" width="320" height="36" rx="18" fill="#2f7d4f"/>
+<text x="1030.0" y="117" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#fff">③ SOLUCIÓN</text>
+<text x="170" y="193.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">El compás</text>
+<rect x="190" y="150" width="320" height="74" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="150" width="6" height="74" rx="3" fill="#b5402a"/>
+<text x="210" y="178" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Cada música tiene su compás, sus</text>
+<text x="210" y="200" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">acentos y sus instrumentos.</text>
+<path d="M512 180.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="150" width="320" height="74" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="150" width="6" height="74" rx="3" fill="#b7791f"/>
+<text x="550" y="178" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Un motor común y cuatro metrónomos</text>
+<text x="550" y="200" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">con marcajes propios.</text>
+<path d="M852 180.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="150" width="320" height="74" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="150" width="6" height="74" rx="3" fill="#2f7d4f"/>
+<text x="890" y="178" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">112 palos y estilos y más de mil</text>
+<text x="890" y="200" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">marcajes.</text>
+<text x="170" y="283.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">Afinar</text>
+<rect x="190" y="240" width="320" height="74" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="240" width="6" height="74" rx="3" fill="#b5402a"/>
+<text x="210" y="268" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Afinar algo más que una guitarra,</text>
+<text x="210" y="290" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">y también la voz.</text>
+<path d="M512 270.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="240" width="320" height="74" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="240" width="6" height="74" rx="3" fill="#b7791f"/>
+<text x="550" y="268" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Detección de tono en el navegador</text>
+<text x="550" y="290" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">y afinaciones por instrumento.</text>
+<path d="M852 270.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="240" width="320" height="74" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="240" width="6" height="74" rx="3" fill="#2f7d4f"/>
+<text x="890" y="268" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Afina: 50 instrumentos, bordón, tu</text>
+<text x="890" y="290" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">voz y ejercicios.</text>
+<text x="170" y="373.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">Practicar</text>
+<rect x="190" y="330" width="320" height="74" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="330" width="6" height="74" rx="3" fill="#b5402a"/>
+<text x="210" y="358" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">La canción va demasiado rápida o</text>
+<text x="210" y="380" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">en otro tono.</text>
+<path d="M512 360.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="330" width="320" height="74" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="330" width="6" height="74" rx="3" fill="#b7791f"/>
+<text x="550" y="358" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Frenar sin cambiar el tono y</text>
+<text x="550" y="380" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">repetir un trozo.</text>
+<path d="M852 360.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="330" width="320" height="74" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="330" width="6" height="74" rx="3" fill="#2f7d4f"/>
+<text x="890" y="358" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Practica: frenar, cambiar el tono,</text>
+<text x="890" y="380" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">sacar el tempo y grabar encima.</text>
+<text x="170" y="463.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">Tocar en directo</text>
+<rect x="190" y="420" width="320" height="74" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="420" width="6" height="74" rx="3" fill="#b5402a"/>
+<text x="210" y="448" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Letras, tonos y listas en papeles</text>
+<text x="210" y="470" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">sueltos.</text>
+<path d="M512 450.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="420" width="320" height="74" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="420" width="6" height="74" rx="3" fill="#b7791f"/>
+<text x="550" y="448" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Repertorio en el aparato y modo</text>
+<text x="550" y="470" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">escenario con pedal.</text>
+<path d="M852 450.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="420" width="320" height="74" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="420" width="6" height="74" rx="3" fill="#2f7d4f"/>
+<text x="890" y="448" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Directo: conciertos, repertorio,</text>
+<text x="890" y="470" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">escenario y armonía.</text>
+<text x="170" y="553.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">La teoría</text>
+<rect x="190" y="510" width="320" height="74" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="510" width="6" height="74" rx="3" fill="#b5402a"/>
+<text x="210" y="538" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">La teoría se estudia en diagramas</text>
+<text x="210" y="560" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">que no suenan.</text>
+<path d="M512 540.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="510" width="320" height="74" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="510" width="6" height="74" rx="3" fill="#b7791f"/>
+<text x="550" y="538" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Lecciones sobre el mástil con</text>
+<text x="550" y="560" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">retos que escuchan.</text>
+<path d="M852 540.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="510" width="320" height="74" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="510" width="6" height="74" rx="3" fill="#2f7d4f"/>
+<text x="890" y="538" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Aprende: 8 lecciones en cuatro</text>
+<text x="890" y="560" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">pasos.</text>
+<text x="170" y="643.0" text-anchor="end" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#3b2a20">Una sola base</text>
+<rect x="190" y="600" width="320" height="74" rx="10" fill="#fbeee9" stroke="#b5402a" stroke-width="1.5"/>
+<rect x="190" y="600" width="6" height="74" rx="3" fill="#b5402a"/>
+<text x="210" y="628" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Ocho apps que repetirían código y</text>
+<text x="210" y="650" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">no se hablarían.</text>
+<path d="M512 630.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="530" y="600" width="320" height="74" rx="10" fill="#fdf5e6" stroke="#b7791f" stroke-width="1.5"/>
+<rect x="530" y="600" width="6" height="74" rx="3" fill="#b7791f"/>
+<text x="550" y="628" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Código común en tres niveles y</text>
+<text x="550" y="650" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">enlaces entre apps.</text>
+<path d="M852 630.0 l14 7 l-14 7 z" fill="#3b2a20" opacity="0.55"/>
+<rect x="870" y="600" width="320" height="74" rx="10" fill="#eaf6ee" stroke="#2f7d4f" stroke-width="1.5"/>
+<rect x="870" y="600" width="6" height="74" rx="3" fill="#2f7d4f"/>
+<text x="890" y="628" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">Un arreglo llega a todas, 62</text>
+<text x="890" y="650" font-family="Helvetica, Arial, sans-serif" font-size="16.5" fill="#2a2622">idiomas y rutinas.</text>
+</svg>
